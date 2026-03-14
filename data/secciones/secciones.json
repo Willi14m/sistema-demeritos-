@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nombre": "9° A",
+    "grado": "9°",
+    "seccion": "A",
+    "turno": "Matutino",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "8° B",
+    "grado": "8°",
+    "seccion": "B",
+    "turno": "Matutino",
+    "activo": true
+  }
+]

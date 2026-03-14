@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "username": "admin@clases.edu.sv",
+    "password": "admin123",
+    "nombre": "Administrador",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "username": "director@clases.edu.sv",
+    "password": "director123",
+    "nombre": "Carlos Martínez",
+    "rol": "director",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "username": "maestro@clases.edu.sv",
+    "password": "maestro123",
+    "nombre": "Ana López",
+    "rol": "maestro",
+    "activo": true
+  },
+  {
+    "id": 4,
+    "username": "alumno@clases.edu.sv",
+    "password": "alumno123",
+    "nombre": "Juan García",
+    "rol": "alumno",
+    "alumno_id": 1,
+    "activo": true
+  }
+]

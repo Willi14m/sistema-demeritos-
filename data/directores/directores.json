@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nombre": "Carlos",
+    "apellido": "Martínez",
+    "user_id": 2,
+    "activo": true
+  }
+]

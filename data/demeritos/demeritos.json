@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "alumno_id": 2,
+    "maestro_id": 1,
+    "motivo": "Falta de respeto",
+    "descripcion": "Interrumpió repetidamente la clase",
+    "puntos": 2,
+    "fecha": "2026-03-10T08:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "alumno_id": 1,
+    "maestro_id": 1,
+    "motivo": "Tarea incompleta",
+    "descripcion": "No entregó la tarea de álgebra",
+    "puntos": 1,
+    "fecha": "2026-03-12T10:15:00.000Z"
+  }
+]

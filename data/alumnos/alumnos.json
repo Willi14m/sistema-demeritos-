@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juan",
+    "apellido": "García",
+    "user_id": 4,
+    "seccion_id": 1,
+    "grado": "9°",
+    "seccion": "A",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "María",
+    "apellido": "Pérez",
+    "user_id": null,
+    "seccion_id": 1,
+    "grado": "9°",
+    "seccion": "A",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos",
+    "apellido": "González",
+    "user_id": null,
+    "seccion_id": 2,
+    "grado": "8°",
+    "seccion": "B",
+    "activo": true
+  }
+]

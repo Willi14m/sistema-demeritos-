@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana",
+    "apellido": "López",
+    "user_id": 3,
+    "materia": "Matemáticas",
+    "activo": true
+  }
+]
